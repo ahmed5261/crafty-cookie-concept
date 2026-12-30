@@ -26,6 +26,10 @@
   } else {
     items.forEach(function (el) { el.classList.add('in'); });
   }
+  // safety: never leave a section hidden if the observer misses it
+  setTimeout(function () {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }, 2500);
 
   // lightbox
   var lb = document.getElementById('lb');
