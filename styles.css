@@ -287,7 +287,12 @@ footer.site .fm{font-family:"Fraunces",serif;font-size:26px;color:#FBF3E4;margin
 /* ---------- responsive ---------- */
 @media (max-width:1000px){
   .hero .grid,.about .grid{grid-template-columns:1fr;gap:36px}
-  .collage{min-height:400px;order:-1}
+  .collage{min-height:0;order:-1;display:flex;gap:14px;align-items:flex-start}
+  .collage .f1,.collage .f2,.collage .f3{position:static;width:33.33%;transform:none;left:auto;right:auto;top:auto;bottom:auto}
+  .collage:hover .f1,.collage:hover .f2,.collage:hover .f3{transform:none}
+  .collage .sticker{width:86px;height:86px;font-size:9.5px}
+  .collage .sticker.s1{right:6px;top:-14px}
+  .collage .sticker.s2{left:6px;bottom:auto;top:44%}
   .cats{grid-template-columns:repeat(3,1fr)}
   .feats,.revs,.steps{grid-template-columns:repeat(2,1fr)}
   .rules,.board{grid-template-columns:1fr;gap:0}
@@ -308,9 +313,12 @@ footer.site .fm{font-family:"Fraunces",serif;font-size:26px;color:#FBF3E4;margin
   section{padding:56px 0}
   .cats{grid-template-columns:1fr 1fr}
   .feats,.revs,.steps{grid-template-columns:1fr}
-  .collage{min-height:330px}
-  .sticker{width:88px;height:88px;font-size:9.5px}
-  .sticker b{font-size:21px}
+  .collage{gap:8px}
+  .collage figure{padding:5px 5px 18px}
+  .sticker{width:72px;height:72px;font-size:8.5px}
+  .sticker b{font-size:18px}
+  .sticker.s1{right:2px;top:-10px}
+  .sticker.s2{display:none}
   .gal{grid-template-columns:1fr 1fr}
   footer.site .cols{grid-template-columns:1fr}
   .item .nm{font-size:17px}
