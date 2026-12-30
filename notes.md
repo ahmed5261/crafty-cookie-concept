@@ -1,8 +1,8 @@
 # The Crafty Cookie, unofficial design concept
 
 Submitted for the TaskMarket brief "Design a custom website for an existing home bakery: The Crafty Cookie".
-Public link: **https://PLACEHOLDER.github.io/crafty-cookie-concept/**
-Built 30 December 2026.
+Public link: **https://ahmed5261.github.io/crafty-cookie-concept/**
+Built 30 December 2026. Source ZIP is in the same submission; this page carries the same text.
 
 ## What this is
 
